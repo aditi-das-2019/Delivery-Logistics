@@ -1,0 +1,154 @@
+{
+  "revenue": 21623614.47,
+  "cost_median": 867.5350000000001,
+  "cost_mean": 864.9445787999999,
+  "cpk_median": 5.7447123614403015,
+  "heavy_share": 0.60372,
+  "local_share": 0.16404,
+  "long_share": 0.33072,
+  "late_rate": 0.26676,
+  "fail_rate": 0.05312,
+  "n": 25000,
+  "late_n": 6669,
+  "fail_n": 1328,
+  "rev_late": 6780033.4616,
+  "rev_fail": 1322450.7057999999,
+  "rating_mean": 3.666,
+  "five_star": 0.29548,
+  "top2": 0.5882,
+  "low2": 0.18088,
+  "partner_best": "Delhivery",
+  "partner_worst": "XpressBees",
+  "partner_delay_min": 24.8,
+  "partner_delay_max": 28.27,
+  "p_partner_late": 0.08120317046813245,
+  "p_partner_rate": 0.14760188105285493,
+  "weather_late": {
+    "Clear": 0.1743,
+    "Cold": 0.1602,
+    "Hot": 0.1712,
+    "Foggy": 0.3032,
+    "Rainy": 0.3735,
+    "Stormy": 0.4145
+  },
+  "weather_fail": {
+    "Clear": 0.0318,
+    "Cold": 0.0315,
+    "Hot": 0.0324,
+    "Foggy": 0.0593,
+    "Rainy": 0.0738,
+    "Stormy": 0.0891
+  },
+  "weather_extra_h": {
+    "Cold": -0.01,
+    "Foggy": 1.72,
+    "Hot": -0.0,
+    "Rainy": 3.02,
+    "Stormy": 4.06
+  },
+  "adverse_share": 0.50352,
+  "adverse_late_share": 0.6863097915729495,
+  "adverse_fail_share": 0.7018072289156626,
+  "mode_delay": {
+    "Standard": 0.0,
+    "Two Day": 0.0043,
+    "Same Day": 0.3254,
+    "Express": 0.7378
+  },
+  "mode_expected": {
+    "Standard": 24.0,
+    "Two Day": 16.0,
+    "Same Day": 8.0,
+    "Express": 4.52
+  },
+  "mode_actual": {
+    "Standard": 6.24,
+    "Two Day": 6.28,
+    "Same Day": 6.24,
+    "Express": 6.23
+  },
+  "premium": {
+    "Express": 49.43210757087871,
+    "Same Day": 98.46721154061319,
+    "Two Day": 0.10832879315598998
+  },
+  "premium_revenue": 926385.9477527973,
+  "cost_slope": 4.995868243032879,
+  "cost_intercept": 113.61377553173114,
+  "cost_r": 0.9907716907515611,
+  "logit_pr2": 0.3945987172559038,
+  "logit_sig": [
+    "weather: Foggy",
+    "weather: Rainy",
+    "weather: Stormy",
+    "mode: Express",
+    "distance (+100 km)"
+  ],
+  "cost_r2": 0.9998669536025367,
+  "per_kg": 2.9531563494409108,
+  "rating_by_status": {
+    "Delayed": 2.4,
+    "Delivered": 4.21,
+    "Failed": 1.31
+  },
+  "rating_r2": 0.642942650566839,
+  "rating_mode": {
+    "Express": 2.72,
+    "Same Day": 3.54,
+    "Standard": 4.22,
+    "Two Day": 4.18
+  },
+  "dev_r2": 0.951437496981302,
+  "p90_actual": {
+    "Standard": 10.0,
+    "Two Day": 11.0,
+    "Same Day": 11.0,
+    "Express": 10.0
+  },
+  "p_region_late": 0.5495011888920109,
+  "p_region_fail": 0.1612969298207817,
+  "heavy_time": 6.247664480222619,
+  "light_time": 6.248612092459877,
+  "n_tests": 37,
+  "n_raw_sig": 15,
+  "n_holm_sig": 14,
+  "holm_sig": [
+    "Delivery mode \u2192 delay",
+    "Delivery mode \u2192 failure",
+    "Distance \u2194 cost",
+    "Weather \u2192 time",
+    "Delivery mode \u2192 rating",
+    "Distance \u2194 time",
+    "Time \u2194 rating",
+    "Weather \u2192 delay",
+    "Weather \u2192 rating",
+    "Distance band \u2192 delay",
+    "Cost \u2194 rating",
+    "Weight \u2194 cost",
+    "Weather \u2192 failure",
+    "Delivery mode \u2192 cost"
+  ],
+  "r2": {
+    "Delivery cost": 0.9999,
+    "Transit time": 0.7355,
+    "Transit time (+ all other variables)": 0.7359,
+    "Time deviation vs promise": 0.9514,
+    "Customer rating": 0.6428
+  },
+  "auc_all": 0.9680889052899486,
+  "auc_core": 0.9681328674833038,
+  "auc_noise": 0.5030679982223107,
+  "mde_partner_pp": 2.5500000000000003,
+  "mde_region_pp": 2.0000000000000004,
+  "scenarios": {
+    "Today": 21.86,
+    "Weather-aware promise (+2/3/4 h in fog/rain/storm)": 12.22,
+    "Express promised as \u2264 10 h": 8.23,
+    "Both changes together": 2.94
+  },
+  "late_premium": 428506.775895944,
+  "recoverable": 264957.5300388933,
+  "star_gap": 2.021185962252146,
+  "excess_failures": 532.1387002909796,
+  "base_strict": 0.21864
+}
